@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reporte de Rendimiento - 2026-03-12 10:38:40</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #0f172a; color: #e2e8f0; padding: 24px; }
+    h1  { font-size: 1.8rem; color: #60a5fa; margin-bottom: 8px; }
+    h2  { font-size: 1.2rem; color: #94a3b8; margin: 24px 0 12px; border-bottom: 1px solid #1e3a5f; padding-bottom: 6px; }
+    .meta  { font-size: 0.85rem; color: #64748b; margin-bottom: 24px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 24px; }
+    .stat-card { background: #1e293b; border-radius: 8px; padding: 16px; border-left: 4px solid #3b82f6; }
+    .stat-card .label  { font-size: 0.75rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-card .value  { font-size: 1.8rem; font-weight: 700; color: #f1f5f9; margin-top: 4px; }
+    table  { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-bottom: 24px; }
+    th     { background: #1e3a5f; color: #93c5fd; padding: 10px 12px; text-align: left; font-weight: 600; }
+    td     { padding: 8px 12px; border-bottom: 1px solid #1e293b; }
+    tr:nth-child(even) td { background: #1a2640; }
+    tr:hover td { background: #1e3a5f; }
+    .sev-crítica   { color: #f87171; font-weight: 700; }
+    .sev-moderada  { color: #fb923c; font-weight: 600; }
+    .sev-leve      { color: #facc15; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 9999px; font-size: 0.75rem; font-weight: 700; }
+    .badge-red    { background: #7f1d1d; color: #fca5a5; }
+    .badge-orange { background: #7c2d12; color: #fdba74; }
+    .badge-yellow { background: #713f12; color: #fde047; }
+    .badge-blue   { background: #1e3a8a; color: #93c5fd; }
+    .section { background: #111827; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+    footer { font-size: 0.75rem; color: #475569; text-align: center; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <h1>&#128200; Monitor de Rendimiento - Reporte Automático</h1>
+  <div class="meta">
+    Generado: <strong>2026-03-12 10:38:40</strong> &nbsp;|&nbsp;
+    Rango analizado: <strong>2026-03-12 07:38 → 2026-03-12 08:37 [DEMO]</strong> &nbsp;|&nbsp;
+    Hosts monitoreados: <strong>5</strong>
+  </div>
+
+  <!-- KPIs -->
+  <div class="stats-grid">
+    <div class="stat-card"><div class="label">Total Anomalías</div><div class="value">82</div></div>
+    <div class="stat-card"><div class="label">Anomalías Críticas</div><div class="value" style="color:#f87171">13</div></div>
+    <div class="stat-card"><div class="label">CPU Máx. (%)</div><div class="value">93.5%</div></div>
+    <div class="stat-card"><div class="label">RAM Máx. (%)</div><div class="value">82.1%</div></div>
+    <div class="stat-card"><div class="label">Disco Máx. (%)</div><div class="value">79.3%</div></div>
+  </div>
+
+  <!-- Top Offenders -->
+  
+  <div class="section">
+    <h2>&#128680; Top Hosts con Más Anomalías</h2>
+    <table>
+      <tr><th>#</th><th>Host</th><th>Total Anomalías</th></tr>
+      
+      <tr>
+        <td>1</td>
+        <td>PC-Contabilidad-02</td>
+        <td><span class="badge badge-red">23</span></td>
+      </tr>
+      
+      <tr>
+        <td>2</td>
+        <td>PC-Gerencia-01</td>
+        <td><span class="badge badge-red">19</span></td>
+      </tr>
+      
+      <tr>
+        <td>3</td>
+        <td>PC-Desarrollo-01</td>
+        <td><span class="badge badge-red">14</span></td>
+      </tr>
+      
+      <tr>
+        <td>4</td>
+        <td>PC-Servidor-01</td>
+        <td><span class="badge badge-red">14</span></td>
+      </tr>
+      
+      <tr>
+        <td>5</td>
+        <td>PC-Contabilidad-01</td>
+        <td><span class="badge badge-red">12</span></td>
+      </tr>
+      
+    </table>
+  </div>
+  
+
+  <!-- Resumen por Host y Métrica -->
+  
+  <div class="section">
+    <h2>&#128202; Resumen de Anomalías por Host y Métrica</h2>
+    <table>
+      <tr>
+        <th>Host</th><th>Métrica</th><th>Total</th>
+        <th>Críticas</th><th>Moderadas</th><th>Leves</th>
+        <th>Valor Promedio</th><th>Valor Máx.</th>
+        <th>Primera Vez</th><th>Última Vez</th>
+      </tr>
+      
+      <tr>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>10</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">7</td>
+        <td>71.89</td>
+        <td>75.93</td>
+        <td>2026-03-12 07:39:40.725202-05:00</td>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>9</strong></td>
+        <td class="sev-crítica">0</td>
+        <td class="sev-moderada">8</td>
+        <td class="sev-leve">1</td>
+        <td>70.27</td>
+        <td>76.84</td>
+        <td>2026-03-12 07:45:40.725202-05:00</td>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>8</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">4</td>
+        <td class="sev-leve">3</td>
+        <td>62.63</td>
+        <td>80.08</td>
+        <td>2026-03-12 07:42:40.725202-05:00</td>
+        <td>2026-03-12 08:27:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>7</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">4</td>
+        <td>64.52</td>
+        <td>69.42</td>
+        <td>2026-03-12 08:02:40.725202-05:00</td>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>7</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">4</td>
+        <td>64.07</td>
+        <td>68.05</td>
+        <td>2026-03-12 07:55:40.725202-05:00</td>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>7</strong></td>
+        <td class="sev-crítica">0</td>
+        <td class="sev-moderada">4</td>
+        <td class="sev-leve">3</td>
+        <td>69.19</td>
+        <td>71.09</td>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+        <td>2026-03-12 08:28:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>6</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">3</td>
+        <td>74.76</td>
+        <td>78.65</td>
+        <td>2026-03-12 07:45:40.725202-05:00</td>
+        <td>2026-03-12 08:10:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>6</strong></td>
+        <td class="sev-crítica">2</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">2</td>
+        <td>90.28</td>
+        <td>93.5</td>
+        <td>2026-03-12 07:57:40.725202-05:00</td>
+        <td>2026-03-12 08:04:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>5</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">1</td>
+        <td class="sev-leve">3</td>
+        <td>83.9</td>
+        <td>90.44</td>
+        <td>2026-03-12 07:59:40.725202-05:00</td>
+        <td>2026-03-12 08:19:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Servidor-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>4</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">1</td>
+        <td class="sev-leve">2</td>
+        <td>70.25</td>
+        <td>73.31</td>
+        <td>2026-03-12 08:17:40.725202-05:00</td>
+        <td>2026-03-12 08:32:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Servidor-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>4</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">2</td>
+        <td class="sev-leve">1</td>
+        <td>79.05</td>
+        <td>82.12</td>
+        <td>2026-03-12 08:15:40.725202-05:00</td>
+        <td>2026-03-12 08:17:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Desarrollo-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>3</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">0</td>
+        <td class="sev-leve">2</td>
+        <td>79.29</td>
+        <td>79.29</td>
+        <td>2026-03-12 07:52:40.725202-05:00</td>
+        <td>2026-03-12 07:52:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Desarrollo-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>3</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">0</td>
+        <td class="sev-leve">2</td>
+        <td>76.94</td>
+        <td>76.94</td>
+        <td>2026-03-12 08:09:40.725202-05:00</td>
+        <td>2026-03-12 08:09:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Gerencia-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>2</strong></td>
+        <td class="sev-crítica">1</td>
+        <td class="sev-moderada">1</td>
+        <td class="sev-leve">0</td>
+        <td>69.78</td>
+        <td>69.78</td>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>1</strong></td>
+        <td class="sev-crítica">0</td>
+        <td class="sev-moderada">0</td>
+        <td class="sev-leve">1</td>
+        <td>74.38</td>
+        <td>74.38</td>
+        <td>2026-03-12 08:00:40.725202-05:00</td>
+        <td>2026-03-12 08:00:40.725202-05:00</td>
+      </tr>
+      
+    </table>
+  </div>
+  
+
+  <!-- Detalle de Anomalías -->
+  
+  <div class="section">
+    <h2>&#9888;&#65039; Detalle de Anomalías Detectadas</h2>
+    <table>
+      <tr>
+        <th>Timestamp</th><th>Host</th><th>Métrica</th>
+        <th>Valor</th><th>Método</th><th>Umbral</th><th>Severidad</th>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:45:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>78.65</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:45:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>78.65</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:59:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>90.44</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:59:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>90.44</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:59:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>90.44</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:59:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>90.44</strong></td>
+        <td><span class="badge badge-blue">threshold</span></td>
+        <td>90.0</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:00:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>74.38</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:01:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>73.99</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:01:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>73.99</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:01:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>73.99</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:10:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>69.28</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:19:40.725202-05:00</td>
+        <td>PC-Contabilidad-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>57.74</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:45:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>63.64</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:47:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>64.46</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:55:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>59.14</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:55:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>59.14</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:02:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>50.73</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:03:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>64.22</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:03:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>64.22</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:03:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>64.22</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:12:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>74.15</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:12:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>74.15</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:12:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>74.15</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:19:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>63.7</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:21:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>63.03</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:21:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>63.03</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:27:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>76.84</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:27:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>76.84</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>68.05</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>68.05</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>68.05</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>69.42</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>69.42</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>64.47</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:36:40.725202-05:00</td>
+        <td>PC-Contabilidad-02</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>69.42</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:42:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>75.51</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:42:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>75.51</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:52:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>79.29</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:52:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>79.29</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:52:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>79.29</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:01:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>23.6</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:09:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>76.94</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:09:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>76.94</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:09:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>76.94</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:13:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>22.62</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:20:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>80.08</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:20:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>80.08</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:20:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>80.08</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:27:40.725202-05:00</td>
+        <td>PC-Desarrollo-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>63.59</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:39:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>74.43</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:39:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>74.43</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:40:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>59.75</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>69.78</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>69.78</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:44:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>66.15</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:46:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>72.56</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:51:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>66.5</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:56:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>71.09</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:56:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>71.09</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:02:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>60.1</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:24:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>75.93</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:24:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>75.93</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:24:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>75.93</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:28:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>69.84</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:28:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>69.84</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:28:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>69.84</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>74.9</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:33:40.725202-05:00</td>
+        <td>PC-Gerencia-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>74.9</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:57:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>87.05</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:57:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>87.05</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 07:57:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>87.05</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:04:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>93.5</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:04:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>93.5</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:04:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>cpu_usage_percent</code></td>
+        <td><strong>93.5</strong></td>
+        <td><span class="badge badge-blue">threshold</span></td>
+        <td>90.0</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:15:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>75.98</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:15:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>75.98</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:17:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>82.12</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:17:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>memory_usage_percent</code></td>
+        <td><strong>82.12</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:17:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>61.07</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:32:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>73.31</strong></td>
+        <td><span class="badge badge-blue">zscore</span></td>
+        <td>3.0</td>
+        <td class="sev-crítica">crítica</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:32:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>73.31</strong></td>
+        <td><span class="badge badge-blue">rolling</span></td>
+        <td>2.5</td>
+        <td class="sev-leve">leve</td>
+      </tr>
+      
+      <tr>
+        <td>2026-03-12 08:32:40.725202-05:00</td>
+        <td>PC-Servidor-01</td>
+        <td><code>disk_usage_percent</code></td>
+        <td><strong>73.31</strong></td>
+        <td><span class="badge badge-blue">iqr</span></td>
+        <td>1.5</td>
+        <td class="sev-moderada">moderada</td>
+      </tr>
+      
+    </table>
+  </div>
+  
+
+  <!-- Resumen estadístico por host -->
+  
+  <div class="section">
+    <h2>&#128187; Métricas Agregadas por Host</h2>
+    <table>
+      <tr>
+        <th>host_name</th><th>cpu_usage_percent_mean</th><th>cpu_usage_percent_std</th><th>cpu_usage_percent_min</th><th>cpu_usage_percent_max</th><th>cpu_usage_percent_p95</th><th>memory_usage_percent_mean</th><th>memory_usage_percent_std</th><th>memory_usage_percent_min</th><th>memory_usage_percent_max</th><th>memory_usage_percent_p95</th><th>disk_usage_percent_mean</th><th>disk_usage_percent_std</th><th>disk_usage_percent_min</th><th>disk_usage_percent_max</th><th>disk_usage_percent_p95</th>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-01</td><td>44.25</td><td>7.64</td><td>34.43</td><td>90.44</td><td>51.95</td><td>54.39</td><td>5.65</td><td>47.02</td><td>78.65</td><td>61.15</td><td>71.68</td><td>0.97</td><td>69.78</td><td>74.38</td><td>73.06</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Contabilidad-02</td><td>33.32</td><td>12.46</td><td>20.28</td><td>76.84</td><td>64.46</td><td>45.15</td><td>5.42</td><td>37.77</td><td>68.05</td><td>52.72</td><td>54.0</td><td>2.65</td><td>50.73</td><td>69.42</td><td>55.44</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Desarrollo-01</td><td>37.0</td><td>9.77</td><td>22.62</td><td>80.08</td><td>45.28</td><td>60.77</td><td>3.5</td><td>53.84</td><td>76.94</td><td>65.92</td><td>66.78</td><td>1.96</td><td>64.23</td><td>79.29</td><td>68.26</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Gerencia-01</td><td>29.57</td><td>7.53</td><td>16.31</td><td>69.78</td><td>38.45</td><td>48.69</td><td>6.08</td><td>40.95</td><td>71.09</td><td>66.17</td><td>62.89</td><td>3.23</td><td>59.75</td><td>75.93</td><td>72.65</td>
+      </tr>
+      
+      <tr>
+        <td>PC-Servidor-01</td><td>46.95</td><td>9.56</td><td>33.97</td><td>93.5</td><td>53.61</td><td>58.96</td><td>5.18</td><td>51.69</td><td>82.12</td><td>66.15</td><td>58.61</td><td>2.16</td><td>55.94</td><td>73.31</td><td>60.22</td>
+      </tr>
+      
+    </table>
+  </div>
+  
+
+  <footer>Generado por Monitor de Rendimiento v1.0.0 &mdash; Prometheus + Pandas</footer>
+</body>
+</html>

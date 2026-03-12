@@ -1,0 +1,94 @@
+# ============================================================
+# Configuración del Monitor de Rendimiento con Prometheus
+# ============================================================
+
+prometheus:
+  url: "http://172.16.140.40:9090"       # URL base de Prometheus
+  timeout: 30                           # Timeout en segundos para requests HTTP
+  verify_ssl: false                     # Verificación SSL (true en producción)
+  # auth:                               # Descomentar si Prometheus requiere autenticación básica
+  #   username: "admin"
+  #   password: "secret"
+
+# -------------------------------------------------------
+# Intervalo de consulta (cuánto tiempo hacia atrás consultar)
+# -------------------------------------------------------
+query:
+  start_offset_hours: 1                 # Horas hacia atrás desde 'ahora'
+  step: "60s"                           # Resolución de los datos (ej: 15s, 30s, 60s, 5m)
+  range_query: true                     # true = range_query | false = instant query
+
+# -------------------------------------------------------
+# PCs monitoreadas (nombre amigable : instancia de Windows Exporter)
+# -------------------------------------------------------
+hosts:
+  - name: "PC-Contabilidad-01"
+    instance: "192.168.1.101:9182"
+  - name: "PC-Contabilidad-02"
+    instance: "192.168.1.102:9182"
+  - name: "PC-Gerencia-01"
+    instance: "192.168.1.110:9182"
+  - name: "PC-Desarrollo-01"
+    instance: "192.168.1.120:9182"
+  - name: "PC-Servidor-01"
+    instance: "192.168.1.200:9182"
+
+# -------------------------------------------------------
+# Umbrales de anomalía por método
+# -------------------------------------------------------
+anomaly:
+  zscore:
+    threshold: 3.0                      # Número de desviaciones estándar para considerar anomalía
+
+  rolling:
+    window: 10                          # Ventana de puntos para media y std móvil
+    sigma_multiplier: 2.5               # Multiplicador de std: mean ± sigma*std
+
+  iqr:
+    multiplier: 1.5                     # IQR clásico = 1.5 | Más estricto = 3.0
+
+  # Umbrales de alerta por métrica (porcentaje, 0-100)
+  thresholds:
+    cpu_usage_percent: 90              # Alertar si CPU > 90%
+    memory_usage_percent: 85          # Alertar si RAM > 85%
+    disk_usage_percent: 90            # Alertar si Disco > 90%
+    disk_latency_ms: 20               # Alertar si latencia de disco > 20 ms
+
+# -------------------------------------------------------
+# Configuración de reportes
+# -------------------------------------------------------
+report:
+  output_dir: "reports"                 # Directorio de salida de reportes
+  formats:
+    - "csv"                             # Exportar datos procesados en CSV
+    - "html"                            # Reporte HTML con tablas
+    - "json"                            # Reporte en formato JSON
+  include_summary: true                 # Incluir resumen por host
+  include_anomalies: true               # Incluir tabla de anomalías detectadas
+  include_top_offenders: true           # Incluir top 5 hosts con más anomalías
+  top_n: 5
+
+# -------------------------------------------------------
+# Visualizaciones
+# -------------------------------------------------------
+visualization:
+  enabled: true
+  output_dir: "reports/plots"
+  dpi: 150
+  figsize: [16, 6]
+  style: "seaborn-v0_8-darkgrid"       # Estilo de matplotlib
+  plots:
+    - "cpu_timeline"
+    - "memory_timeline"
+    - "disk_timeline"
+    - "anomaly_heatmap"
+    - "boxplot_comparison"
+
+# -------------------------------------------------------
+# Logging
+# -------------------------------------------------------
+logging:
+  level: "INFO"                         # DEBUG | INFO | WARNING | ERROR
+  log_file: "logs/monitor.log"
+  max_bytes: 10485760                   # 10MB
+  backup_count: 5
